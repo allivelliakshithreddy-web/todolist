@@ -1,0 +1,14 @@
+{
+  "name": "taskflow-todolist",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Medium-complexity To-Do List web app with subtasks, priorities, filters, drag-and-drop, and JSON import/export",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test store.test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
